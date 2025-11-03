@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="icon" href="assets/register.png">
+    <title>RegisterPage-BuyBloom</title>
+    <link rel="stylesheet" href="CSS/register.css">
+</head>
+<body>
+    <img src="assets\bi.jpg" alt="">
+    <form action="">
+        <legend><marquee behavior="" direction="right"> Create an account</marquee>
+           
+        </legend>
+        <br><br><br>
+        <label for="Firstname">
+            Firstname
+        </label>
+        <input type="text" placeholder="Enter Your First Name" id="Firstname" required>
+    <br><br>
+    <label for="Sirname">
+        Sirname
+    </label>
+    <input type="text" placeholder="Enter Your Sirname" id="Sirname" required>
+<br><br>
+    <label for="Email " >
+        Email
+    </label>
+    <input style=" width: 100%;
+    height: 40px;
+   border-radius: 10px; 
+   border: none;
+   padding-left: 10px;
+   margin-top: 10px; " type="email " placeholder="Enter Your email " id="email " required> 
+    <br><br>
+ <label for="Password">
+        Password
+    </label>
+    <input type="password" placeholder="Enter Your password" id="Password" required>
+<br><br>
+<label for="yob">
+Year of Birth
+</label>
+<input type="date" id="yob"required>
+<br><br>
+<label for="dt">
+date and time
+</label>
+<input type="datetime-local" id="dt" required>
+<br><br>
+<label for="phone">
+phone number
+</label>
+<input type="tel" placeholder="e.g 078.." id="phone" required>
+<br><br>
+
+<label for="file">
+    Upload CV/Resume
+</label>
+<input type="file" id="file" required>
+<br><br>
+
+<label for="yos">year of study</label>
+<!--dropdown-->
+<select name="" id="yos">
+    <option value="" disabled>select</option>
+<option value="">year 1</option>
+<option value="">year 2</option>
+<option value="">year 3</option>
+<option value="">year 4</option>
+<option value="">year 5</option>
+<option value="">year 6</option>
+</select>
+<br><br>
+
+<p><b>Choose Your Favorite Football Team</b></p>
+<input type="radio" id="man U" name="team">
+<label for="man U"> man U</label>
+<br>
+<input type="radio" id="chelsea"  name="team">
+<label for="chelsea"> chelsea</label>
+<br>
+<input type="radio" id="Arsenal"  name="team">
+<label for="Arsenal"> Arsenal</label>
+<br><br>
+
+<p>Select programming languages that you are proficient in</p>
+<input type="checkbox" id="JS" name="javascript">
+<label for="JS">JavaScript</label>
+<br>
+<input type="checkbox" id="python" name="python">
+<label for="python">python</label>
+<br>
+<input type="checkbox" id="csharp" name="csharp">
+<label for="csharp">csharp</label>
+<br><br>
+
+<label for="message"><b>Describe yourself</b></label>
+<br>
+<textarea name="" id="message" cols="30" rows="5"></textarea>
+<br>
+
+<button type="submit">Register Now</button>
+</form>
+</body>
+</html>

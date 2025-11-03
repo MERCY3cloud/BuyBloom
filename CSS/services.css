@@ -1,0 +1,91 @@
+h1{
+ text-align: center; 
+ font-size: 70px;  
+}
+#FS{
+    color: red;
+}
+body{
+    background-color: aquamarine;
+}
+#S{
+    color: black;
+    font-weight: bolder;
+}
+.PARAGRAPH{
+    font-display: auto;
+    color: black;
+    font-size: larger;
+    font-weight: bolder;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#VIP{
+    background-color: grey;
+    display: flex;
+    margin: 40px;
+    padding-top: 30px;
+    border-radius:50px ;
+}
+#VIP img{
+    margin-right: 40px;
+    border-radius: 60px;
+}
+#VIP:hover{
+    background-color:rgb(9, 0, 128);
+    color: red;
+}
+#VIP button{
+    border-radius: 40px;
+}#shipping{
+    display: flex;
+    margin: 40px;
+    border-radius: 70px;
+}
+#VIP button:hover{
+    background-color: aqua;
+}
+#mydiv{
+margin: 40px;
+text-align: center;
+text-wrap-style: pretty;
+font-weight: bolder;
+}
+#shipping:hover{
+    color: black;
+    background-color: white;
+}
+#shipping img{
+    border-radius: 80px;
+}
+#shipping button{
+    border-radius: 50px;
+
+}
+#shipping button:hover{
+    background-color: aqua;
+}
+.parent{
+    display: flex;
+    gap: 90px;
+    background-color: white;
+    margin: 80px;
+
+}
+.parent img{
+    width: 240px;
+    height: 240px;
+    object-fit: 50px;
+    background-color: white;
+    background-image: none;
+    margin: 10px;
+}
+.parent ul{
+    font-size: medium;
+}
+.parent p{
+    font-size: large;
+}
+
+    
+    
